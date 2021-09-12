@@ -1,20 +1,21 @@
-Welcome to the Modern-Trading-Platform wiki!
+# MTP wiki!
 
-# Expected Features:
+## Expected Features:
 
 * Gradle
 * OAuth Configuration
 * Google/FB Authentication
-* Swagger
+* Swagger (Look at SpringDocs, OpenApi etc?)
 * Custom Validations
-* Logging (AOP) Perf/Trace
-* Metrics (Splunk/Grafana)
-* Spring Actuator
+* Logging (AOP) Perf/Trace    [Done @LogExecutionTime and LoggingExecutionTimeAspect.java]
+* Splunk 
+* Spring Actuator    [Done]
+* Metrics (Prometheus/Grafana)    [Done - docker example checked in]
 * Security Filters
 * OAuth
 * Caching using EhCache, Redis as future work
 * Global Exception Handling
 * Multi-Threading 
-* Reactive internally uses this (https://spring.io/reactive)
+* Reactive internally uses this (https://spring.io/reactive) [Started]
 * Batch Process
 * Event Driven Notification Feature (Kafka / RabbitMQ)

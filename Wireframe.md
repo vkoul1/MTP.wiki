@@ -1,6 +1,6 @@
-[[images/MTP-Login.png]]
+[[images/MTP-Login.svg]]
 
-[[images/MTP-Main.png]]
+[[images/MTP-Main.svg]]
 
 
 

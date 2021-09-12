@@ -3,7 +3,7 @@
 ## Expected Features:
 
 * Gradle
-* OAuth Configuration
+* OAuth Configuration  (see https://spring.io/guides/tutorials/spring-boot-oauth2/)
 * Google/FB Authentication
 * Swagger (Look at SpringDocs, OpenApi etc?)
 * Custom Validations
